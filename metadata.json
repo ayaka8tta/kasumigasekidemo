@@ -1,6 +1,5 @@
-
 {
-  "name": "fav Journey Companion",
+  "name": "霞が関キャピタルへようこそ",
   "description": "A LINE Mini App designed to build long-term relationships with hotel guests through travel missions and personalized hotel diagnosis.",
   "requestFramePermissions": [
     "camera",

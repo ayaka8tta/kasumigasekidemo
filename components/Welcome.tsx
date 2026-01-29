@@ -8,43 +8,47 @@ interface Props {
 const Welcome: React.FC<Props> = ({ onStart }) => {
   return (
     <div className="animate-fadeIn">
-      <div className="relative h-96 overflow-hidden">
+      <div className="relative h-[480px] overflow-hidden">
         <img 
-          src="https://picsum.photos/seed/fav1/800/1200" 
-          alt="Luxury Hotel Room" 
-          className="w-full h-full object-cover"
+          src="https://images.unsplash.com/photo-1590490360182-c33d57733427?q=80&w=2000&auto=format&fit=crop" 
+          alt="Minimalist Luxury Loft" 
+          className="w-full h-full object-cover scale-105"
         />
-        <div className="absolute inset-0 bg-black bg-opacity-30 flex items-end p-8">
+        <div className="absolute inset-0 bg-gradient-to-t from-black/60 via-transparent to-transparent flex items-end p-10">
           <div>
-            <h1 className="text-white text-3xl font-bold leading-tight mb-2">
-              「またね」と言える<br />場所を見つける旅。
+            <h1 className="text-white text-3xl font-bold leading-snug mb-3 tracking-wide">
+              自分らしく、<br />
+              深く、休息する旅。
             </h1>
-            <p className="text-white text-sm opacity-90 font-light">
-              今すぐ予約しなくて大丈夫。<br />
-              あなたの理想の過ごし方を教えてください。
+            <p className="text-white/80 text-xs font-light tracking-widest leading-relaxed uppercase">
+              Modern Luxury Self-Service Stay
             </p>
           </div>
         </div>
       </div>
 
-      <div className="p-8">
-        <div className="bg-emerald-50 border border-emerald-100 p-4 rounded-xl mb-8">
-          <h2 className="fav-text-accent font-bold mb-1">まずはミッションに参加しましょう</h2>
-          <p className="text-stone-600 text-xs leading-relaxed">
-            3つの質問に答えるだけで、あなたの旅のスタイルに合わせた「fav」の楽しみ方を提案します。
+      <div className="p-10 -mt-6 bg-[#FDFCFB] rounded-t-[40px] relative z-10">
+        <div className="mb-10 text-center">
+          <h2 className="text-stone-400 text-[10px] font-bold tracking-[0.2em] uppercase mb-4">Introduction</h2>
+          <p className="text-stone-800 text-sm font-light leading-loose">
+            favは、広々としたキッチンやサウナを備えた<br />
+            「暮らすように泊まる」ための拠点。<br />
+            あなたに最適な滞在プランを診断しましょう。
           </p>
         </div>
 
         <button 
           onClick={onStart}
-          className="w-full fav-accent text-white py-4 rounded-full font-medium shadow-xl active:scale-95 transition-transform"
+          className="w-full luxury-slate text-white py-5 rounded-full font-medium tracking-[0.1em] shadow-2xl active:scale-[0.98] transition-all"
         >
-          ミッションを開始する
+          診断をはじめる
         </button>
 
-        <p className="text-center mt-6 text-stone-400 text-xs italic">
-          あなたにぴったりのホテルをストック。
-        </p>
+        <div className="mt-12 flex justify-center gap-2">
+            <div className="w-1 h-1 rounded-full bg-stone-900"></div>
+            <div className="w-1 h-1 rounded-full bg-stone-200"></div>
+            <div className="w-1 h-1 rounded-full bg-stone-200"></div>
+        </div>
       </div>
     </div>
   );
